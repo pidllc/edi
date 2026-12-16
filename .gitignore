@@ -1,0 +1,6 @@
+__pycache__/**/*
+dbtemppassword
+temp/
+.DS_Store
+emailSecret.env
+email_payload_multi.json
