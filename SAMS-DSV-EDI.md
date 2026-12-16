@@ -44,7 +44,5 @@
 29. Select profile SAMSD PK Summary
 30. Print to pdf
 31. Attach the pick tickets to email and send it to edipid@pidllc.com and pidorders@3plwd.com
-32. 
-33. Attach both files and send to 3pl (Karen, EdiPid, Sidd)
 # When doing second batch.
-31. Generate 997 & 855. Rename with .out extension and send it out in isoft/outbox/walmart folder
+32. Generate 997 & 855. Rename with .out extension and send it out in isoft/outbox/walmart folder
